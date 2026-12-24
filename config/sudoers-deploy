@@ -1,0 +1,2 @@
+# /etc/sudoers.d/deploy — дозволяє deploy лише перезапускати сервіс застосунку
+deploy ALL=(root) NOPASSWD: /usr/bin/systemctl restart nature-random.service

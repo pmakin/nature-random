@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nature Random</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <main>
+    <h1>Nature Random</h1>
+    <p class="sub">Випадкове фото тварини або природи</p>
+    <figure>
+      <img src="{{ src }}" alt="{{ title }}">
+      <figcaption>{{ title }}</figcaption>
+    </figure>
+    <a class="btn" href="/">Інше фото</a>
+    <footer>версія {{ version }}</footer>
+  </main>
+</body>
+</html>

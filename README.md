@@ -46,7 +46,7 @@ docker run -d --name nature -p 5000:5000 nature-random:1.0
 curl http://localhost:5000/health
 ```
 
-Готовий образ: `docker pull <DOCKERHUB_LOGIN>/nature-random:1.0`
+Готовий образ: `docker pull pmakin1/nature-random:1.0`
 
 ## Маршрути
 

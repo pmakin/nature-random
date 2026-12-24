@@ -16,7 +16,7 @@ _TOPICS = [
 ]
 
 REMOTE_IMAGES = [
-    {"url": f"https://loremflickr.com/1024/683/{tag}?lock={i + 1}", "title": title}
+    {"url": f"https://picsum.org/seed/{tag}/1024/683", "title": title}
     for i, (tag, title) in enumerate(_TOPICS)
 ]
 
